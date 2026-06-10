@@ -34,7 +34,7 @@ Local-first. Thermodynamically efficient. Built by a creator for creators.
 
 Three produced plays (Edinburgh Fringe, Juilliard, Fordham). Observer bylines. Now building HZL AI: profit-driven climate solutions through thermodynamic AI.
 
-**Background:** Tuba, marching band director, show choir arranger, regional theater (30+ shows), playwriting MFA.
+**Background:** Tuba, marching band director, show choir arranger, regional theater (30+ shows), playwriting BA.
 
 **Thesis:** Creative tools should be built by creators. AI should serve artists, not replace them.
 
